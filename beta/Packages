@@ -3522,6 +3522,25 @@ Homepage: https://github.com/Computershik73/Venetium-iOS
 Section: Networking
 Depends: firmware (>= 5.0), firmware (<< 11.0)
 Architecture: iphoneos-arm
+Version: 150.7871.222.19
+Installed-Size: 144120
+Depiction: https://computershik73.github.io/repo/beta/apps/ru.computershik.venetium/
+Icon: https://computershik73.github.io/repo/beta/icons/ru.computershik.venetium.png
+Filename: debs/ru.computershik.venetium_150.7871.222.19_iphoneos-arm.deb
+Size: 54682714
+MD5sum: a99ef6730415b88595cfdfd042d9c6bb
+SHA1: 7b24adbbee48f2dbff232790cbf9c0b18b824a79
+SHA256: 2a5d557a71c2cb920324778a089e639d6808cc8c6c4183909a837031898f5890
+
+Package: ru.computershik.venetium
+Name: Venetium
+Description: Браузер на Chromium 150 (Blink и V8 с JIT) для iOS 5–10 с джейлбрейком: интерфейс Chrome для Android, блокировка рекламы, 30 языков
+Maintainer: computershik
+Author: computershik
+Homepage: https://github.com/Computershik73/Venetium-iOS
+Section: Networking
+Depends: firmware (>= 5.0), firmware (<< 11.0)
+Architecture: iphoneos-arm
 Version: 150.7871.222.1
 Installed-Size: 144080
 Depiction: https://computershik73.github.io/repo/beta/apps/ru.computershik.venetium/
