@@ -3418,6 +3418,27 @@ MD5sum: 390ceb7a9babee3f0e705e36bc3b1c55
 SHA1: 0646be8572b37e848ff05d11463f319ab8977e18
 SHA256: 276678b99f919181b455f2b95466a009628faa6a22714f8cdafba24f89b711cd
 
+Package: ru.computershik.venetium.ios11
+Conflicts: ru.computershik.venetium
+Replaces: ru.computershik.venetium
+Name: Venetium (iOS 11+)
+Description: Браузер на Chromium 150 (Blink и V8 с JIT) для iOS 11 и новее (64 бита) с джейлбрейком: вид Chrome времён iOS 6, загрузки, менеджер паролей, блокировка рекламы, скриншоты сайтов на главной, 30 языков; сообщает о новых версиях
+Maintainer: computershik
+Author: computershik
+Homepage: https://github.com/Computershik73/Venetium-iOS
+Section: Networking
+Depends: firmware (>= 11.0)
+Architecture: iphoneos-arm
+Version: 150.7871.222.26
+Installed-Size: 171636
+Depiction: https://computershik73.github.io/repo/beta/apps/ru.computershik.venetium.ios11/
+Icon: https://computershik73.github.io/repo/beta/icons/ru.computershik.venetium.ios11.png
+Filename: debs/ru.computershik.venetium.ios11_150.7871.222.26_iphoneos-arm.deb
+Size: 51637818
+MD5sum: 378259f97ec130a3973cc9fd2ece9bed
+SHA1: 17db6a6563239737c69bb03328ed98822dabc453
+SHA256: b307b875b5506f49dfcc460b181c7bd5f209675f323d85ccaf35d00973cb4925
+
 Package: ru.computershik.venetium
 Name: Venetium
 Description: Браузер на Chromium 150 (Blink и V8 с JIT) для iOS 5–10 с джейлбрейком: интерфейс Chrome для Android, блокировка рекламы, 30 языков
@@ -3588,3 +3609,22 @@ Size: 54940246
 MD5sum: 01b05151c76d18bd66416e1ca38b8888
 SHA1: 24cba1afee333530ea9f0a8af5355fda0a30fcfa
 SHA256: 49075873ba398337fb70eeaee6fe3b43b1d65addf181b5d77ed7a47847c65dd4
+
+Package: ru.computershik.venetium
+Name: Venetium
+Description: Браузер на Chromium 150 (Blink и V8 с JIT) для iOS 5–10 с джейлбрейком: вид Chrome времён iOS 6, загрузки, менеджер паролей, блокировка рекламы, скриншоты сайтов на главной, 30 языков; обновляется сам
+Maintainer: computershik
+Author: computershik
+Homepage: https://github.com/Computershik73/Venetium-iOS
+Section: Networking
+Depends: firmware (>= 5.0), firmware (<< 11.0)
+Architecture: iphoneos-arm
+Version: 150.7871.222.26
+Installed-Size: 145000
+Depiction: https://computershik73.github.io/repo/beta/apps/ru.computershik.venetium/
+Icon: https://computershik73.github.io/repo/beta/icons/ru.computershik.venetium.png
+Filename: debs/ru.computershik.venetium_150.7871.222.26_iphoneos-arm.deb
+Size: 54941398
+MD5sum: 1dd68dc5eacce56fedcae1a0d239344b
+SHA1: 8ddfaf9a15ae119cc5de3ddaf3e56495e4132176
+SHA256: 3313c50413a7cc1d894c6968eaeeac53c41ce9d19ef363aeb03344b53859522b
