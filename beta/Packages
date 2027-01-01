@@ -3429,15 +3429,15 @@ Homepage: https://github.com/Computershik73/Venetium-iOS
 Section: Networking
 Depends: firmware (>= 11.0)
 Architecture: iphoneos-arm
-Version: 150.7871.222.27
-Installed-Size: 171668
+Version: 150.7871.222.29
+Installed-Size: 175828
 Depiction: https://computershik73.github.io/repo/beta/apps/ru.computershik.venetium.ios11/
 Icon: https://computershik73.github.io/repo/beta/icons/ru.computershik.venetium.ios11.png
-Filename: debs/ru.computershik.venetium.ios11_150.7871.222.27_iphoneos-arm.deb
-Size: 51632124
-MD5sum: 73be400ea6f7886a30d9b2734fadb777
-SHA1: 54706c78dde2e43878de85f02c6d589d5988b16f
-SHA256: b6b9898e58bae13212540294d683a253b013fd1ad55789c7fda478def4b995af
+Filename: debs/ru.computershik.venetium.ios11_150.7871.222.29_iphoneos-arm.deb
+Size: 52950188
+MD5sum: cfb0a373dbcc940245cf56d93c4cf498
+SHA1: b97dfd502aa82ce76a660eb1e10175f06355f355
+SHA256: 96ed6be1b8cb1e864775ea6626bde2f63b563c187aaf28ae968c7cbf4cdc322b
 
 Package: ru.computershik.venetium
 Name: Venetium
@@ -3448,12 +3448,12 @@ Homepage: https://github.com/Computershik73/Venetium-iOS
 Section: Networking
 Depends: firmware (>= 5.0), firmware (<< 11.0)
 Architecture: iphoneos-arm
-Version: 150.7871.222.27
-Installed-Size: 145016
+Version: 150.7871.222.29
+Installed-Size: 148996
 Depiction: https://computershik73.github.io/repo/beta/apps/ru.computershik.venetium/
 Icon: https://computershik73.github.io/repo/beta/icons/ru.computershik.venetium.png
-Filename: debs/ru.computershik.venetium_150.7871.222.27_iphoneos-arm.deb
-Size: 54942368
-MD5sum: 8803f1ad919d8a87981cce67611c72ca
-SHA1: ce4a193a584eb5ba2d7b1d1efabff8671c1c54da
-SHA256: d2a1f8bb574d6f8b81ddace01e8e65edcdd2261faefc5471951a704640097f7d
+Filename: debs/ru.computershik.venetium_150.7871.222.29_iphoneos-arm.deb
+Size: 56458296
+MD5sum: 36c1e8b2d5d814c5e2522d94e99c47e8
+SHA1: c1851157bad380f8cf94148a77a32fd8067be575
+SHA256: 32acbb0057bcb95f0a6a9f8c1039c670563d3fd6d165875fe24e631c65be1e86
